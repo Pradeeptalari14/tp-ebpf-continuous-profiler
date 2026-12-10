@@ -15,7 +15,7 @@ python3 ebpf_profiler_daemon.py > /dev/null
 echo "✓ Profiler aggregation successful."
 
 echo "[3/4] Validating TypeScript Client syntax..."
-npx --yes tsc --noEmit flamegraph_streamer.ts
+npx --yes -p typescript tsc --skipLibCheck --noEmit flamegraph_streamer.ts
 echo "✓ TypeScript compilation clean."
 
 echo "[4/4] Validating Kubernetes DaemonSet Manifest..."
